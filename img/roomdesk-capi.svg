@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 228"><title>Capi, de RoomDesk</title>
+<style>
+.fur{fill:#c98a4b}.fdk{fill:#8a5530}.o{stroke:#5a3418;stroke-width:2.5;stroke-linejoin:round}
+.l{fill:none;stroke:#3b2314;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.eye{animation:b 5s infinite}.eL{transform-origin:70px 82px}.eR{transform-origin:130px 82px}
+@keyframes b{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.wave{transform-origin:170px 210px;animation:w 1.2s ease-in-out infinite alternate}
+@keyframes w{from{transform:rotate(0)}to{transform:rotate(-8deg)}}
+@media(prefers-reduced-motion:reduce){.eye,.wave{animation:none}}
+</style>
+<defs><clipPath id="hx"><path d="M100 6 194 60v108l-94 54L6 168V60z"/></clipPath></defs>
+<path d="M100 6 194 60v108l-94 54L6 168V60z" fill="#14301f"/>
+<g clip-path="url(#hx)">
+<circle cx="100" cy="96" r="78" fill="#1f5a3d"/>
+<circle cx="44" cy="54" r="2.4" fill="#e0b85c" opacity=".7"/><circle cx="160" cy="44" r="1.8" fill="#e0b85c" opacity=".6"/><circle cx="170" cy="84" r="1.4" fill="#e0b85c" opacity=".5"/>
+<g transform="translate(0 20)">
+<path class="fur" d="M26,206 C26,168 50,138 100,138 C150,138 174,168 174,206Z"/>
+<path fill="none" stroke="#a8693a" stroke-width="2.5" stroke-linecap="round" d="M44,186 l4,-6 M154,186 l-4,-6"/>
+<ellipse cx="100" cy="200" rx="42" ry="46" fill="#f0cf9a"/>
+<path d="M60,148 Q100,170 140,148" fill="none" stroke="#8e2a35" stroke-width="8" stroke-linecap="round"/>
+<circle cx="100" cy="166" r="5" fill="none" stroke="#e0b04a" stroke-width="3"/>
+<rect x="98.3" y="170" width="3.4" height="20" rx="1.5" fill="#e0b04a"/><rect x="101" y="181" width="5" height="3" rx="1" fill="#e0b04a"/><rect x="101" y="186" width="4" height="3" rx="1" fill="#e0b04a"/>
+<ellipse class="fur o" cx="58" cy="42" rx="11" ry="10"/><ellipse class="fdk" cx="59" cy="43" rx="5.5" ry="5"/>
+<ellipse class="fur o" cx="142" cy="42" rx="11" ry="10"/><ellipse class="fdk" cx="141" cy="43" rx="5.5" ry="5"/>
+<path class="fur o" d="M38,92 C36,52 62,32 100,32 C138,32 164,52 162,92 C164,128 140,148 100,148 C60,148 36,128 38,92Z"/>
+<path class="fur" d="M90,34 l4,-9 l3,7 l5,-8 l2,9 l5,-5 l-1,8Z"/>
+<path d="M90,34 l4,-9 l3,7 l5,-8 l2,9 l5,-5 l-1,8" fill="none" stroke="#5a3418" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="58" cy="104" rx="10" ry="6" fill="#e88a7a" opacity=".55"/><ellipse cx="142" cy="104" rx="10" ry="6" fill="#e88a7a" opacity=".55"/>
+<g class="eye eL"><ellipse cx="70" cy="82" rx="8" ry="9" fill="#3b2314"/><circle cx="72.5" cy="78.5" r="2.6" fill="#fff"/></g>
+<g class="eye eR"><ellipse cx="130" cy="82" rx="8" ry="9" fill="#3b2314"/><circle cx="132.5" cy="78.5" r="2.6" fill="#fff"/></g>
+<g class="l"><path d="M62,66 Q70,62 78,65"/><path d="M122,65 Q130,62 138,66"/></g>
+<path fill="#e9bd85" class="o" d="M70,96 C70,76 84,70 100,70 C116,70 130,76 130,96 C138,112 132,140 100,141 C68,140 62,112 70,96Z"/>
+<path d="M83,91 C83,82 117,82 117,91 C117,100 107,103 100,103 C93,103 83,100 83,91Z" fill="#8a5233" stroke="#5a3418" stroke-width="2"/>
+<ellipse cx="94" cy="92" rx="2" ry="1.4" fill="#3b2314"/><ellipse cx="106" cy="92" rx="2" ry="1.4" fill="#3b2314"/>
+<path d="M100,103 V108" class="l"/>
+<path d="M86,110 Q100,108 114,110 Q112,130 100,130 Q88,130 86,110Z" fill="#7a2e2e" stroke="#5a3418" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M92,124 Q100,118 108,124 Q104,129 100,129 Q96,129 92,124Z" fill="#e88a7a"/>
+<g class="wave"><path class="fur o" d="M150,210 C150,170 156,140 164,124 L182,130 C178,150 176,180 178,210Z"/>
+<ellipse class="o" fill="#a8693a" cx="173" cy="120" rx="13" ry="15"/><path class="l" d="M167,110 v6 M173,108 v7 M179,110 v6"/></g>
+</g>
+</g>
+<path d="M100 6 194 60v108l-94 54L6 168V60z" fill="none" stroke="#e0b85c" stroke-width="5" stroke-linejoin="round"/>
+</svg>

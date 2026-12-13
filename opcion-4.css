@@ -1,0 +1,153 @@
+@import url(componentes.css);
+/* Opción 4 · Atardecer en el lago. Groovy de los setenta sobre Atitlán: sol a rayas, volcanes y ondas. Letra: Bagel Fat One, en lugar de Queen Wosha. */
+@font-face{font-family:'Bagel Fat One';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bagel-latin.woff2) format('woff2')}
+:root{
+  --noche:#26215C; --violeta:#3A2F7A; --naranja:#F26B3A; --rosa:#F59BB5; --sol:#FFC94A; --lago:#2C6FB7; --crema:#FFF1DC; --arena:#FBE3C2; --tinta:#231C45;
+  --c-bg:var(--crema); --c-paper:#FFF9EF; --c-ink:var(--tinta); --c-display:'Bagel Fat One','Work Sans',sans-serif; --c-display-w:400;
+  --c-focus:var(--naranja); --c-check:var(--naranja); --c-link:#C24A1A; --c-accent:var(--sol); --c-accent-ink:var(--tinta); --c-accent2:var(--noche); --c-hi:var(--naranja);
+  --c-op-line:rgba(38,33,92,.35); --c-op-bw:2px; --c-op-r:999px; --c-field-r:999px; --c-r:22px; --c-q-r:26px; --c-q-shadow:none; --c-q-bg:#FFF9EF;
+  --c-demo-hoy:var(--naranja); --c-bk-a:rgba(44,111,183,.16); --c-bk-a-ink:#1E4F86; --c-bk-j:var(--noche); --c-demo-btn:var(--noche); --c-demo-shadow:0 18px 40px -18px rgba(38,33,92,.5); --c-range:var(--naranja);
+}
+h1,h2,h3{line-height:1.02;letter-spacing:-.005em}
+.btn svg{width:20px;height:20px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font:400 1.1rem/1 'Bagel Fat One',sans-serif;text-decoration:none;transition:transform .2s cubic-bezier(.3,1.5,.5,1)}
+.btn:hover{transform:scale(1.05) rotate(-2deg)}
+.btn-1{background:var(--sol);color:var(--tinta);box-shadow:0 6px 0 #D99A1E}
+.btn-2{background:transparent;color:inherit;box-shadow:inset 0 0 0 3px currentColor}
+.btn.sm{min-height:44px;padding:0 18px;font-size:1rem}
+.btn.grande{min-height:66px;font-size:1.35rem}
+.link{font-weight:600;color:#C24A1A;text-underline-offset:4px}
+.tag{display:inline-block;vertical-align:middle;font:400 13px/1 'Bagel Fat One',sans-serif;padding:7px 11px;border-radius:999px;background:var(--rosa);color:var(--tinta)}
+/* Barra */
+.top{position:sticky;top:0;z-index:30;background:var(--noche);color:var(--crema)}
+.top .wrap{display:flex;align-items:center;gap:22px;min-height:70px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font:400 30px/1 'Bagel Fat One',sans-serif;color:var(--sol)}
+.brand img{width:44px;height:44px;background:var(--crema);border-radius:50%;padding:4px}
+.nav{display:flex;align-items:center;gap:18px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none}.nav a:hover{color:var(--sol)}
+.top .menu-btn{color:var(--crema)}
+/* Portada: atardecer sobre el lago */
+.hero{position:relative;background:linear-gradient(180deg,var(--noche) 0,#4A2F7F 55%,#8E3F7E 100%);color:var(--crema);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding-block:50px 90px}
+.chip-sol{display:inline-block;background:rgba(255,241,220,.14);padding:8px 16px;border-radius:999px;font-weight:600;font-size:14px}
+.hero h1{font-size:clamp(3.2rem,7vw,6.2rem);margin-block:18px 20px}
+.dest{display:inline-block;color:var(--sol);background:linear-gradient(transparent 62%,rgba(245,155,181,.55) 62% 92%,transparent 92%)}
+.lede{font-size:1.15rem;max-width:44ch;color:#F1DDEA}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;color:#F1DDEA}
+.checks li{display:flex;gap:6px;align-items:center}.checks .i{width:16px;height:16px;color:var(--sol)}
+.arte{justify-self:center;width:100%;max-width:560px}
+.paisaje{width:100%;height:auto;display:block;border-radius:0 0 50% 50%/0 0 14% 14%}
+.sol{animation:amanecer 1.8s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes amanecer{from{transform:translateY(90px)}}
+.olas{animation:olas 6s ease-in-out infinite alternate}
+@keyframes olas{to{transform:translateX(-24px)}}
+.tortuga-nada{animation:nadar 5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes nadar{0%{transform:translate(0,0) rotate(-6deg)}100%{transform:translate(-60px,6px) rotate(4deg)}}
+.onda{position:absolute;left:0;right:0;bottom:-1px;height:40px;background:var(--crema);-webkit-mask:radial-gradient(28px 20px at 28px 0,#0000 98%,#000) -28px 20px/56px 40px repeat-x;mask:radial-gradient(28px 20px at 28px 0,#0000 98%,#000) -28px 20px/56px 40px repeat-x}
+.who .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-block:28px}
+.who p{font:400 1.3rem 'Bagel Fat One',sans-serif;color:var(--violeta)}
+.who ul{display:flex;flex-wrap:wrap;gap:10px}
+.who li{display:flex;gap:8px;align-items:center;padding:10px 16px;border-radius:999px;background:var(--arena);font-weight:600;font-size:15px}
+.who li:nth-child(2){background:#FCD3DF}.who li:nth-child(3){background:#D6E6F8}.who li:nth-child(4){background:#FFE7A8}
+.who .i{color:var(--naranja)}
+/* Secciones */
+.sec{padding-block:86px;position:relative}
+.sec-head{display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;margin-bottom:36px;max-width:820px}
+.sec-head h2{font-size:clamp(2.3rem,5vw,3.8rem);color:var(--violeta)}
+.sec-head p{grid-column:2;margin-top:10px;opacity:.8;max-width:58ch}
+.sol-n{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font:400 1.6rem/1 'Bagel Fat One',sans-serif;color:var(--tinta);background:radial-gradient(circle,var(--sol) 0 52%,var(--crema) 53% 60%,var(--naranja) 61% 70%,var(--crema) 71% 78%,var(--rosa) 79%)}
+.duo{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.duo .sec-head{margin-bottom:0}
+.resultado{padding:36px;display:grid;gap:12px;border-radius:40px;background:var(--noche);color:var(--crema);box-shadow:0 24px 50px -24px rgba(38,33,92,.7)}
+.resultado [data-r="anual"],.resultado [data-c="total"]{color:var(--sol)}
+.resultado .link{color:var(--sol)}.resultado small{opacity:.75}
+.resultado .recupera b,.resultado [data-r="mitad"]{color:var(--rosa)}
+.calc-acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.pegado{position:sticky;top:100px}
+/* Precios: pastillas grandes */
+.s-precios{background:var(--arena)}
+.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.plan{background:#FFF9EF;border-radius:40px;padding:30px;display:flex;flex-direction:column;gap:12px;box-shadow:0 18px 40px -28px rgba(38,33,92,.6)}
+.plan h3{font-size:1.6rem;color:var(--violeta)}
+.monto{font:400 3.1rem/1 'Bagel Fat One',sans-serif;color:var(--naranja)}
+.monto small{font:600 14px 'Work Sans',sans-serif;color:var(--tinta);opacity:.7}
+.plan .feats{flex:1;font-size:15px}
+.letra{font-size:13px;opacity:.75}
+.destacado{background:var(--noche);color:var(--crema);transform:translateY(-10px)}
+.destacado h3{color:var(--sol)}.destacado .monto{color:var(--rosa)}.destacado .monto small{color:var(--crema)}.destacado .feats .i{color:var(--sol)}
+.plan .btn-2{color:var(--violeta)}
+/* Servicios como burbujas de color */
+.servs{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.serv{border-radius:44px;padding:30px;display:grid;gap:20px;align-content:start}
+.serv.ancho{grid-column:1/-1;grid-template-columns:1fr 1.1fr;align-items:start}
+.b-rosa{background:#FCD3DF}.b-lago{background:var(--lago);color:var(--crema)}.b-sol{background:#FFE7A8}.b-crema{background:var(--arena)}
+.b-lago .feats .i{color:var(--sol)}.b-lago .link,.b-lago .mas summary{color:var(--sol)}.b-lago .ideal{color:#D6E6F8}
+.serv .txt{display:grid;gap:12px;align-content:start;position:relative}
+.serv h3{font-size:2.2rem}
+.logo-s{position:absolute;top:-4px;right:0;width:54px}
+.ideal{font-size:15px;opacity:.85}
+.recibe{font-size:15px;background:rgba(255,255,255,.45);padding:12px 16px;border-radius:20px}
+.b-lago .recibe{background:rgba(255,255,255,.12)}
+.links{display:flex;flex-wrap:wrap;gap:18px}
+.browser{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 18px 40px -22px rgba(38,33,92,.6)}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--crema)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--rosa)}.bar i:nth-child(2){background:var(--sol)}.bar i:nth-child(3){background:var(--lago)}
+.bar span{margin-left:8px;font-size:12px;opacity:.7}
+.dron{position:relative}.dron img{border-radius:30px}
+.hud{position:absolute;top:14px;right:14px;font:400 18px 'Bagel Fat One',sans-serif;background:var(--sol);color:var(--tinta);padding:6px 14px;border-radius:999px}
+.semaforo{display:grid;gap:12px}
+.semaforo span{padding:16px 22px;border-radius:999px;font:400 1.3rem 'Bagel Fat One',sans-serif}
+.semaforo .r{background:#F7A3A0}.semaforo .y{background:#FFE07A}.semaforo .g{background:#A8E0C2}
+.rd-nota{margin-top:10px;font-size:14px;opacity:.75}
+.s-cot{background:#FFF9EF}
+/* Proyectos */
+.s-proy{background:var(--crema)}
+.work{display:grid;grid-template-columns:1fr 1fr .62fr;gap:26px;align-items:start}
+.proj{text-decoration:none;display:grid;gap:12px;padding:14px;border-radius:32px;background:#FFF9EF;box-shadow:0 18px 40px -28px rgba(38,33,92,.6);transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+.proj:hover{transform:translateY(-6px) rotate(-1deg)}
+.proj .vis.cel{display:grid;place-items:center;background:linear-gradient(180deg,var(--sol),var(--naranja));border-radius:24px;padding:18px}
+.phone{width:min(170px,100%);border:6px solid var(--noche);border-radius:26px;overflow:hidden}
+.meta{padding-inline:6px}.meta h3{font-size:1.35rem;color:var(--violeta)}.meta span{font-size:14px;opacity:.75}
+.mas-link{margin-top:24px}
+/* Proceso */
+.s-proceso{background:var(--noche);color:var(--crema)}
+.s-proceso .sec-head h2{color:var(--sol)}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.paso{background:rgba(255,241,220,.08);border-radius:36px;padding:26px;display:grid;gap:10px;align-content:start}
+.paso-n{width:56px;height:56px;border-radius:50%;background:var(--sol);color:var(--tinta);display:grid;place-items:center;font:400 1.6rem/1 'Bagel Fat One',sans-serif}
+.paso:nth-child(2) .paso-n{background:var(--naranja)}.paso:nth-child(3) .paso-n{background:var(--rosa)}.paso:nth-child(4) .paso-n{background:#9CC7F0}
+.paso h3{font-size:1.4rem}
+.paso p{font-size:15px;opacity:.85}
+/* Nosotros */
+.sello{display:grid;justify-items:center;gap:14px;text-align:center}
+.sello img{width:min(250px,70%);background:radial-gradient(circle,var(--sol) 0 50%,var(--naranja) 51% 62%,var(--rosa) 63%);border-radius:50%;padding:22px}
+.sello .grande{width:62px;color:var(--violeta)}
+.sello figcaption{font-size:14px;opacity:.75;max-width:30ch}
+.s-nos p+p{margin-top:12px}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.vals div{border-radius:28px;padding:18px;background:var(--arena)}
+.vals div:nth-child(2){background:#FCD3DF}.vals div:nth-child(3){background:#D6E6F8}
+.vals b{display:block;font:400 1.3rem 'Bagel Fat One',sans-serif;color:var(--violeta)}
+.vals span{font-size:14px}
+.s-faq{background:var(--arena)}
+.s-faq .duo > div > p a{color:#C24A1A;font-weight:600}
+/* Cierre */
+.final{background:linear-gradient(180deg,var(--naranja),#E0709A);color:var(--crema)}
+.final-box{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:26px;padding-block:70px}
+.final h2{font-size:clamp(2.6rem,6vw,4.4rem);margin-bottom:10px}
+.final p{max-width:52ch}.final a:not(.btn){color:var(--crema);font-weight:600}
+.pie{background:var(--noche);color:var(--crema)}
+.pie .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;padding-block:28px;font-size:14px}
+.pie .brand{margin-right:0;font-size:26px}.pie .brand img{width:38px;height:38px}
+.pie nav{display:flex;flex-wrap:wrap;gap:16px;margin-left:auto}.pie .legal{width:100%;opacity:.7}
+@media(max-width:960px){
+  .hero-grid,.duo,.serv.ancho{grid-template-columns:minmax(0,1fr)}
+  .servs,.work,.planes{grid-template-columns:minmax(0,1fr)}
+  .pasos,.vals{grid-template-columns:1fr 1fr}
+  .pegado{position:static}.top .btn span{display:none}.destacado{transform:none}
+}
+@media(max-width:560px){.pasos,.vals{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:3rem}}
+
+/* En celular el menú se abre con el botón */
+@media(max-width:960px){.nav{display:none}.top.open .nav{display:flex}}

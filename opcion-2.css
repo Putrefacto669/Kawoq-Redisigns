@@ -1,0 +1,177 @@
+@import url(componentes.css);
+/* Opción 2 · Camioneta. Los rótulos pintados de las camionetas de Guatemala: franjas, letras gordas con sombra y un letrero que dice DIRECTO. Letra: Luckiest Guy, en lugar de Ellak. */
+@font-face{font-family:'Luckiest Guy';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/luckiest-latin.woff2) format('woff2')}
+:root{
+  --rojo:#D7263D; --amarillo:#FFC914; --azul:#1B4FBF; --verde:#0E9F6E; --negro:#111111; --crema:#FFF8EE; --gris:#4B4B4B;
+  --c-bg:var(--crema); --c-paper:#fff; --c-ink:var(--negro); --c-display:'Luckiest Guy','Work Sans',sans-serif; --c-display-w:400;
+  --c-focus:var(--azul); --c-check:var(--verde); --c-link:var(--azul); --c-accent:var(--amarillo); --c-accent-ink:var(--negro); --c-accent2:var(--negro); --c-hi:var(--rojo);
+  --c-op-line:var(--negro); --c-op-bw:2.5px; --c-op-r:10px; --c-field-r:10px; --c-r:12px; --c-q-r:12px; --c-q-shadow:inset 0 0 0 2.5px var(--negro);
+  --c-demo-hoy:var(--rojo); --c-bk-a:rgba(27,79,191,.15); --c-bk-a-ink:#173F92; --c-bk-j:var(--verde); --c-demo-btn:var(--negro); --c-demo-shadow:0 0 0 3px var(--negro); --c-range:var(--rojo);
+}
+h1,h2,h3{text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.btn svg{width:20px;height:20px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:12px;border:3px solid var(--negro);font:400 1.05rem/1 'Luckiest Guy',sans-serif;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;box-shadow:0 5px 0 var(--negro);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--negro)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--negro)}
+.btn-1{background:var(--amarillo);color:var(--negro)}
+.btn-2{background:#fff;color:var(--negro)}
+.btn.sm{min-height:44px;padding:0 16px;font-size:.95rem}
+.btn.grande{min-height:64px;font-size:1.3rem}
+.link{font-weight:600;color:var(--azul);text-underline-offset:4px}
+.tag{display:inline-block;vertical-align:middle;font:400 13px/1 'Luckiest Guy',sans-serif;letter-spacing:.04em;padding:6px 9px 4px;border-radius:8px;background:var(--rojo);color:#fff;border:2px solid var(--negro);transform:rotate(-4deg)}
+/* Barra */
+.top{position:sticky;top:0;z-index:30;background:var(--negro);color:#fff}
+.top::after{content:"";display:block;height:8px;background:repeating-linear-gradient(90deg,var(--rojo) 0 60px,var(--amarillo) 60px 120px,var(--azul) 120px 180px,var(--verde) 180px 240px)}
+.top .wrap{display:flex;align-items:center;gap:22px;min-height:68px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font:400 28px/1 'Luckiest Guy',sans-serif;color:var(--amarillo);text-shadow:2px 2px 0 var(--rojo)}
+.brand img{width:44px;height:44px;background:var(--crema);border-radius:50%;padding:3px}
+.nav{display:flex;align-items:center;gap:18px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none}.nav a:hover{color:var(--amarillo)}
+.top .btn{box-shadow:0 4px 0 var(--rojo);border-color:var(--amarillo)}
+.top .menu-btn{color:#fff}
+/* Portada: el frente de la camioneta con el letrero DIRECTO */
+.hero{background:var(--crema);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:56px 64px}
+.ruta{display:inline-flex;align-items:center;gap:10px;font-weight:600}
+.ruta span{background:var(--negro);color:var(--amarillo);font:400 15px/1 'Luckiest Guy',sans-serif;padding:7px 10px 5px;border-radius:6px}
+.hero h1{font-size:clamp(3.2rem,7.6vw,6.6rem);margin-block:18px 20px;text-shadow:4px 4px 0 var(--amarillo)}
+.dest{display:inline-block;background:var(--rojo);color:#fff;padding:.04em .18em 0;border-radius:10px;border:4px solid var(--negro);text-shadow:4px 4px 0 var(--negro);transform:rotate(-3deg)}
+.lede{font-size:1.15rem;max-width:44ch;color:var(--gris)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;font-weight:600}
+.checks li{display:flex;gap:6px;align-items:center}.checks .i{width:16px;height:16px;color:var(--verde)}
+.bus{max-width:440px;justify-self:center;width:100%;background:var(--rojo);border:4px solid var(--negro);border-radius:44px 44px 18px 18px;padding:18px 18px 0;box-shadow:10px 10px 0 var(--negro);position:relative}
+.letrero{background:var(--negro);border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:4px;overflow:hidden;border:3px solid #333}
+.led{font:400 clamp(2rem,4.4vw,2.9rem)/1 'Luckiest Guy',sans-serif;color:var(--amarillo);text-align:center;letter-spacing:.08em;text-shadow:0 0 12px rgba(255,201,20,.6);animation:led 2.4s steps(1) infinite}
+@keyframes led{50%{opacity:.82}}
+.marq{display:flex;width:max-content;animation:marq 18s linear infinite;color:#FF9C3A;font:400 14px/1.3 'Luckiest Guy',sans-serif;letter-spacing:.06em}
+@keyframes marq{to{transform:translateX(-50%)}}
+.parabrisas{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px;height:120px}
+.parabrisas i{background:linear-gradient(160deg,#9BD3F0,#4D8FC0);border:3px solid var(--negro);border-radius:10px}
+.limpia{position:absolute;bottom:6px;width:6px;height:96px;background:var(--negro);border-radius:3px;transform-origin:50% 100%;animation:limpiar 3s ease-in-out infinite}
+.l1{left:24%}.l2{left:74%;animation-delay:.2s}
+@keyframes limpiar{0%,40%,100%{transform:rotate(-58deg)}20%{transform:rotate(30deg)}}
+.frente{position:relative;margin-top:14px;padding:16px 0 18px;background:repeating-linear-gradient(180deg,var(--amarillo) 0 10px,var(--rojo) 10px 18px,var(--azul) 18px 28px,var(--rojo) 28px 36px,var(--verde) 36px 46px,var(--rojo) 46px 54px);border-top:3px solid var(--negro);margin-inline:-18px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;justify-items:center}
+.faro{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle,#FFFBE0 0 35%,var(--amarillo) 36% 70%,#B08700 71%);border:4px solid var(--negro);animation:faro 5s 1s infinite}
+@keyframes faro{0%,6%,100%{box-shadow:none}3%{box-shadow:0 0 30px 12px rgba(255,236,150,.85)}}
+.parrilla{width:96px;height:96px;border-radius:18px;background:repeating-linear-gradient(90deg,#d8d8d8 0 6px,#8f8f8f 6px 9px);border:4px solid var(--negro);display:grid;place-items:center}
+.parrilla img{width:64px;height:64px;background:var(--crema);border-radius:50%;padding:4px;border:3px solid var(--negro)}
+.placa{grid-column:1/-1;margin-top:12px;background:#fff;border:3px solid var(--negro);border-radius:8px;padding:4px 14px 2px;font:400 18px/1 'Luckiest Guy',sans-serif;letter-spacing:.1em}
+.defensa{height:26px;margin-inline:-18px;background:var(--negro);border-radius:0 0 14px 14px}
+.franjas{height:22px;background:repeating-linear-gradient(-45deg,var(--rojo) 0 18px,var(--amarillo) 18px 36px,var(--azul) 36px 54px,var(--verde) 54px 72px);border-block:3px solid var(--negro)}
+.who{background:var(--negro);color:#fff}
+.who .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-block:20px}
+.who p{font:400 1.2rem 'Luckiest Guy',sans-serif;color:var(--amarillo);text-transform:uppercase}
+.who ul{display:flex;flex-wrap:wrap;gap:10px}
+.who li{display:flex;gap:8px;align-items:center;padding:8px 14px;border-radius:999px;background:#222;font-weight:600;font-size:15px}
+.who .i{color:var(--amarillo)}
+/* Secciones */
+.sec{padding-block:86px}
+.sec-head{display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;margin-bottom:36px;max-width:820px}
+.sec-head h2{font-size:clamp(2.3rem,5vw,3.9rem);text-shadow:3px 3px 0 var(--amarillo)}
+.sec-head p{grid-column:2;margin-top:10px;color:var(--gris);max-width:58ch}
+.parada{width:58px;height:58px;border-radius:50%;background:var(--amarillo);border:4px solid var(--negro);display:grid;place-items:center;font:400 1.8rem/1 'Luckiest Guy',sans-serif;box-shadow:0 4px 0 var(--negro)}
+.duo{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.duo .sec-head{margin-bottom:0}
+.resultado{padding:32px;display:grid;gap:12px;background:var(--azul);color:#fff;border:4px solid var(--negro);border-radius:22px;box-shadow:10px 10px 0 var(--negro)}
+.resultado [data-r="anual"],.resultado [data-c="total"]{color:var(--amarillo);text-shadow:4px 4px 0 var(--negro)}
+.resultado .link{color:var(--amarillo)}.resultado small{opacity:.8}
+.resultado .recupera b,.resultado [data-r="mitad"]{color:var(--amarillo)}
+.calc-acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.pegado{position:sticky;top:110px}
+.s-servicios{background:#fff}
+.servs{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.serv{border:4px solid var(--negro);border-radius:22px;overflow:hidden;background:#fff;box-shadow:8px 8px 0 var(--negro);display:grid;align-content:start}
+.serv .txt{padding:26px;display:grid;gap:12px;align-content:start;position:relative}
+.serv h3{font-size:2.1rem;padding:18px 26px 14px;margin:-26px -26px 6px;border-bottom:4px solid var(--negro)}
+.serv .vis{padding:0 26px 26px}
+.c-rojo h3{background:var(--rojo);color:#fff}.c-azul h3{background:var(--azul);color:#fff}.c-amarillo h3{background:var(--amarillo)}.c-verde h3{background:var(--verde);color:#fff}
+.serv.ancho{grid-column:1/-1;grid-template-columns:1fr 1.1fr;align-items:start}
+.serv.ancho .vis{padding:26px}
+.logo-s{position:absolute;top:-8px;right:18px;width:52px;z-index:1;background:#fff;border:3px solid var(--negro);border-radius:12px;padding:5px}
+.ideal{font-size:15px;color:var(--gris)}
+.recibe{font-size:15px;border-top:3px dashed var(--negro);padding-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:18px}
+.browser{border:3px solid var(--negro);border-radius:12px;overflow:hidden;background:#fff}
+.bar{display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:3px solid var(--negro);background:var(--amarillo)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--negro)}
+.bar span{margin-left:8px;font-size:12px;font-weight:600}
+.dron{position:relative}.dron img{border:3px solid var(--negro);border-radius:12px}
+.hud{position:absolute;top:10px;right:36px;font:400 18px 'Luckiest Guy',sans-serif;background:var(--rojo);color:#fff;padding:4px 10px 2px;border-radius:8px;border:2px solid var(--negro)}
+.semaforo{display:grid;gap:12px}
+.semaforo span{padding:16px 18px;border:3px solid var(--negro);border-radius:999px;font:400 1.3rem 'Luckiest Guy',sans-serif;text-transform:uppercase}
+.semaforo .r{background:#F28B97}.semaforo .y{background:#FFE07A}.semaforo .g{background:#86D8B5}
+.rd-nota{margin-top:10px;font-size:14px;color:var(--gris)}
+/* Pasajes: precios como boletos */
+.s-precios{background:var(--amarillo)}
+.s-precios .sec-head h2{text-shadow:3px 3px 0 #fff}
+.s-precios .sec-head p{color:#3a3000}
+.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.plan{position:relative;background:#fff;border:3px solid var(--negro);border-radius:16px;padding:26px 26px 24px;display:flex;flex-direction:column;gap:12px;box-shadow:6px 6px 0 var(--negro)}
+.perfora{position:relative;display:block;margin:6px -26px 2px;border-top:3px dashed var(--negro)}
+.perfora::before,.perfora::after{content:"";position:absolute;top:-14px;width:24px;height:24px;border-radius:50%;background:var(--amarillo);border:3px solid var(--negro)}
+.perfora::before{left:-15px;clip-path:inset(0 0 0 50%)}.perfora::after{right:-15px;clip-path:inset(0 50% 0 0)}
+.plan h3{font-size:1.5rem}
+.monto{font:400 3rem/1 'Luckiest Guy',sans-serif;color:var(--rojo)}
+.monto small{font:600 14px 'Work Sans',sans-serif;color:var(--gris)}
+.nota{font-weight:600}
+.plan .feats{flex:1;font-size:15px}
+.letra{font-size:13px;color:var(--gris)}
+.destacado{background:var(--negro);color:#fff}
+.destacado .monto{color:var(--amarillo)}.destacado .letra,.destacado .monto small{color:#ccc}.destacado .perfora{border-color:#fff}.destacado .feats .i{color:var(--amarillo)}
+.s-calc{background:var(--crema)}
+.s-cot{background:#fff}
+/* Paradas recientes */
+.s-proy{background:var(--crema)}
+.work{display:grid;grid-template-columns:1fr 1fr .62fr;gap:26px;align-items:start}
+.proj{text-decoration:none;display:grid;gap:12px;background:#fff;border:3px solid var(--negro);border-radius:18px;padding:14px;box-shadow:6px 6px 0 var(--negro);transition:transform .15s}
+.proj:hover{transform:rotate(-1deg) translateY(-3px)}
+.proj .vis.cel{display:grid;place-items:center;background:var(--azul);border-radius:12px;padding:16px}
+.phone{width:min(170px,100%);border:6px solid var(--negro);border-radius:22px;overflow:hidden}
+.meta h3{font-size:1.3rem}.meta span{font-size:14px;color:var(--gris)}
+.mas-link{margin-top:24px}
+/* Paradas del proceso, sobre una línea de ruta */
+.s-proceso{background:var(--negro);color:#fff}
+.s-proceso .sec-head h2{text-shadow:3px 3px 0 var(--rojo)}.s-proceso .sec-head p{color:#ccc}
+.s-proceso .parada{box-shadow:0 4px 0 var(--rojo)}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative}
+.pasos::before{content:"";position:absolute;left:30px;right:30px;top:28px;border-top:6px dashed var(--amarillo)}
+.paso{position:relative;display:grid;gap:10px;align-content:start}
+.paso-n{width:60px;height:60px;border-radius:50%;background:var(--rojo);border:4px solid var(--amarillo);display:grid;place-items:center;font:400 1.8rem/1 'Luckiest Guy',sans-serif;color:#fff}
+.paso h3{font-size:1.5rem;color:var(--amarillo)}
+.paso p{font-size:15px;color:#ddd}
+/* Nosotros */
+.s-nos{background:var(--crema)}
+.sello{display:grid;justify-items:center;gap:14px;text-align:center}
+.sello img{width:min(240px,70%);background:#fff;border-radius:50%;border:4px solid var(--negro);padding:16px;box-shadow:8px 8px 0 var(--rojo)}
+.sello .grande{width:64px;color:var(--rojo)}
+.sello figcaption{font-size:14px;color:var(--gris);max-width:30ch}
+.s-nos p+p{margin-top:12px}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.vals div{border:3px solid var(--negro);border-radius:14px;padding:14px;background:#fff}
+.vals div:nth-child(1){background:#FFE07A}.vals div:nth-child(2){background:#BFD2FF}.vals div:nth-child(3){background:#9FE3C8}
+.vals b{display:block;font:400 1.3rem 'Luckiest Guy',sans-serif;text-transform:uppercase}
+.vals span{font-size:14px}
+.s-faq{background:#fff}
+.s-faq .duo > div > p a{color:var(--azul);font-weight:600}
+/* Cierre */
+.final{background:var(--rojo);color:#fff;border-top:4px solid var(--negro)}
+.final-box{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:26px;padding-block:66px}
+.final h2{font-size:clamp(2.6rem,6vw,4.4rem);text-shadow:4px 4px 0 var(--negro);margin-bottom:10px}
+.final p{max-width:52ch}.final a:not(.btn){color:var(--amarillo)}
+.pie{background:var(--negro);color:#fff}
+.pie::before{content:"";display:block;height:8px;background:repeating-linear-gradient(90deg,var(--rojo) 0 60px,var(--amarillo) 60px 120px,var(--azul) 120px 180px,var(--verde) 180px 240px)}
+.pie .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;padding-block:28px;font-size:14px}
+.pie .brand{margin-right:0;font-size:24px}.pie .brand img{width:36px;height:36px}
+.pie nav{display:flex;flex-wrap:wrap;gap:16px;margin-left:auto}.pie .legal{width:100%;opacity:.7}
+@media(max-width:960px){
+  .hero-grid,.duo,.serv.ancho{grid-template-columns:minmax(0,1fr)}
+  .servs,.work,.planes{grid-template-columns:minmax(0,1fr)}
+  .pasos,.vals{grid-template-columns:1fr 1fr}.pasos::before{display:none}
+  .pegado{position:static}.top .btn span{display:none}
+  .bus{max-width:340px}
+}
+@media(max-width:560px){.pasos,.vals{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:3rem}}
+
+/* En celular el menú se abre con el botón */
+@media(max-width:960px){.nav{display:none}.top.open .nav{display:flex}}
